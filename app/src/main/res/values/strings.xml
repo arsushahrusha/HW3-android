@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">BOTANICA</string>
+    <string name="load_pic">Loading in prosess</string>
+    <string name="error_pic">Error</string>
+    <string name="url">"https://api.giphy.com/"</string>
+    <string name="gif_description">gif image</string>
+    <string name="error_description">error window</string>
+
+    <string name="error_button">Try again</string>
+    <string name="error_notification">Error happened. Check your internet connection.</string>
+
+    <string name="click_text">Gif number: %1$s</string>
+    <string name="submit_button">Ok</string>
+
+    <string name="main_name">BOTANICA</string>
+    <string name="address">Москва. Улица Пушкина, 10, подъезд 7</string>
+    <string name="address_chevron"> ›</string>
+    <string name="bouquet_description">Букет</string>
+    <string name="composition_title">Состав:</string>
+    <string name="composition_items">Белые лилии\nРозовые розы\nВеточки травы\nГортензии</string>
+    <string name="packaging_title">Упаковка:</string>
+    <string name="packaging_value">Крафт</string>
+    <string name="additional_title">Дополнительно:</string>
+    <string name="additional_value">Флористический гидропакет</string>
+    <string name="add_to_cart">Добавить в корзину</string>
+    <string name="default_product_name">Букет 1</string>
+    <string name="default_product_price">17000₽</string>
+    <string name="search_hint">Поиск</string>
+    <string name="build_your_bouquet">СОБЕРИ\n\nСВОЙ БУКЕТ</string>
+    <string name="popular">ПОПУЛЯРНОЕ</string>
+
+    <string name="mono_bouquets">МОНОБУКЕТЫ</string>
+    <string name="author_bouquets">АВТОРСКИЕ\nБУКЕТЫ</string>
+    <string name="flowers_in_box">ЦВЕТЫ В\nКОРОБКЕ</string>
+    <string name="flowers_by_piece">ЦВЕТЫ\nПОШТУЧНО</string>
+
+    <string name="product_1_name">Букет 1</string>
+    <string name="product_1_price">17000₽</string>
+    <string name="product_1_rating">4.8</string>
+    <string name="product_1_reviews">1000</string>
+
+    <string name="product_2_name">Букет 2</string>
+    <string name="product_2_price">15000₽</string>
+    <string name="product_2_rating">4.7</string>
+    <string name="product_2_reviews">850</string>
+
+    <string name="product_3_name">Букет 3</string>
+    <string name="product_3_price">22000₽</string>
+    <string name="product_3_rating">4.9</string>
+    <string name="product_3_reviews">1200</string>
+
+    <string name="product_4_name">Букет 4</string>
+    <string name="product_4_price">18000₽</string>
+    <string name="product_4_rating">4.6</string>
+    <string name="product_4_reviews">950</string>
+
+    <string name="product_5_name">Букет 5</string>
+    <string name="product_5_price">13000₽</string>
+    <string name="product_5_rating">4.5</string>
+    <string name="product_5_reviews">700</string>
+
+    <string name="product_6_name">Букет 6</string>
+    <string name="product_6_price">25000₽</string>
+    <string name="product_6_rating">5.0</string>
+    <string name="product_6_reviews">1500</string>
+</resources>
